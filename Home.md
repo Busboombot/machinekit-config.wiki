@@ -1,3 +1,3 @@
 Welcome to the machinekit-config wiki!
 
-[Attaching a Joypad]
+[[Attaching a Joypad]]
