@@ -1,5 +1,6 @@
 # General Advice
   
+* [BEST RECENT OVERVIEW!](https://jetforme.org/2018/04/machinekit-on-bbb/)
 * [General Machinekit/ELinux advice.](https://elinux.org/Beagleboard:BeagleBoneBlack_Debian) 
 * [Configure u-Boot overlay](https://elinux.org/Beagleboard:BeagleBoneBlack_Debian#U-Boot_Overlays)
 # Expand Flash partition
