@@ -1,3 +1,4 @@
-Welcome to the machinekit-config wiki!
+
+[[Initial BeagleBone Setup]]
 
 [[Attaching a Joypad]]
